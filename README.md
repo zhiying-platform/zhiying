@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/logo/final/zhiying-logo.png" alt="知映 zhiying" width="420">
+  <img src="./assets/readme/hero.svg" width="100%" alt="知映 zhiying — 把收藏夹里吃灰的视频变成可问答的知识库：下载 → 转写 → 画面识别 → 对齐 → 摘要入库，问答溯源到时间点。Python/FastAPI，V1.4.0，数据 100% 本地。四种使用方式：Windows 安装器 / Web / MCP Agent / CLI。">
 </p>
 
 <p align="center">
@@ -105,6 +105,10 @@ claude mcp add zhiying -- <仓库路径>\scripts\zhiying-mcp.cmd
 ```
 
 ## 架构
+
+<p align="center">
+  <img src="./assets/readme/architecture.svg" width="100%" alt="架构：Web/MCP/CLI 三入口 → FastAPI :8600（download yt-dlp、transcribe 三级降级、frames、vlm 适配器、assemble 双形态、summarize、kb 入库）→ 混合检索 → RAG 问答引用深链 → 导出器。适配器接口原则：切换供应商只改配置不改代码。">
+</p>
 
 ```
 Web / Agent(MCP) / CLI
