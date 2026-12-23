@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1200" height="300" viewBox="0 0 1200 300"
+     role="img" aria-labelledby="title desc">
+  <title id="title">知映架构</title>
+  <desc id="desc">Web / Agent(MCP) / CLI 三入口 → FastAPI :8600 → 下载/转写/画面/对齐/摘要/入库 → 混合检索 → RAG 问答引用深链。适配器接口原则：转写引擎/VLM/LLM/向量库/导出器全部可切换。</desc>
+  <defs>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif; }
+      .brand { font-family: 'Songti SC', 'SimSun', Georgia, serif; }
+    </style>
+  </defs>
+  <rect width="1200" height="300" rx="24" fill="#faf9f7"/>
+
+  <g transform="translate(48 40)">
+    <rect width="220" height="50" rx="12" fill="#f3efe9" stroke="#d9d2c7"/><text x="110" y="31" text-anchor="middle" class="sans" font-size="16" fill="#1f1a1a">Web :8600</text>
+    <rect y="60" width="220" height="50" rx="12" fill="#f3efe9" stroke="#d9d2c7"/><text x="110" y="91" text-anchor="middle" class="mono" font-size="15" fill="#1f1a1a">Agent · MCP ×5</text>
+    <rect y="120" width="220" height="50" rx="12" fill="#f3efe9" stroke="#d9d2c7"/><text x="110" y="151" text-anchor="middle" class="mono" font-size="15" fill="#1f1a1a">CLI · zhiying ingest</text>
+  </g>
+  <g transform="translate(320 40)">
+    <rect width="330" height="190" rx="14" fill="#f3efe9" stroke="#d43a2e" stroke-width="1.2"/>
+    <text x="20" y="34" class="mono" font-size="17" fill="#d43a2e">FastAPI :8600</text>
+    <text x="20" y="60" class="sans" font-size="15" fill="#6b7280">download · yt-dlp 断点续传</text>
+    <text x="20" y="84" class="sans" font-size="15" fill="#6b7280">transcribe · 字幕→SenseVoice→Whisper</text>
+    <text x="20" y="108" class="sans" font-size="15" fill="#6b7280">frames · PySceneDetect / seek</text>
+    <text x="20" y="132" class="sans" font-size="15" fill="#6b7280">vlm · LongCat-2.5 / SiliconFlow 适配器</text>
+    <text x="20" y="156" class="sans" font-size="15" fill="#6b7280">assemble A1 双形态 · summarize A3</text>
+    <text x="20" y="180" class="sans" font-size="15" fill="#6b7280">kb · PG 16 + pgvector 入库</text>
+  </g>
+  <line x1="268" y1="145" x2="320" y2="135" stroke="#c9c2b8" stroke-width="1.5"/>
+  <g transform="translate(700 40)">
+    <rect width="220" height="60" rx="12" fill="#f3efe9" stroke="#1f1a1a"/><text x="110" y="26" text-anchor="middle" class="sans" font-size="16" fill="#1f1a1a">混合检索</text><text x="110" y="48" text-anchor="middle" class="mono" font-size="13" fill="#6b7280">pgvector + tsvector</text>
+    <rect y="80" width="220" height="60" rx="12" fill="#f3efe9" stroke="#d43a2e"/><text x="110" y="106" text-anchor="middle" class="sans" font-size="16" fill="#1f1a1a">RAG 问答 A4</text><text x="110" y="128" text-anchor="middle" class="mono" font-size="13" fill="#6b7280">引用深链 → 时间点</text>
+    <rect y="160" width="220" height="60" rx="12" fill="#f3efe9" stroke="#d9d2c7"/><text x="110" y="186" text-anchor="middle" class="sans" font-size="16" fill="#1f1a1a">导出器</text><text x="110" y="208" text-anchor="middle" class="mono" font-size="13" fill="#6b7280">md / skill 包</text>
+  </g>
+  <line x1="650" y1="135" x2="700" y2="70" stroke="#c9c2b8" stroke-width="1.5"/>
+  <line x1="650" y1="160" x2="700" y2="110" stroke="#c9c2b8" stroke-width="1.5"/>
+  <line x1="650" y1="190" x2="700" y2="190" stroke="#c9c2b8" stroke-width="1.5"/>
+  <text x="48" y="270" class="sans" font-size="15" fill="#8a8f98">设计原则：转写引擎 / VLM / 文本 LLM / 向量库 / 导出器全部为适配器接口——切换供应商只改配置不改代码（DR-16 / DR-20）</text>
+</svg>
